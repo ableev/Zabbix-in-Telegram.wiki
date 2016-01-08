@@ -3,11 +3,11 @@
 2. Mention you bot in the group (for example, `@ZbxTgDevBot`)
 
 ## Test from command line
-Run script from command line
-`./zbxtg.py "Zabbix in Telegram" "test" "$(echo -e "zbxtg;chat")"`
+Run script from command line<br/>
+`./zbxtg.py "Zabbix in Telegram" "test" "$(echo -e "zbxtg;chat")"`<br/>
 The first argument is the name of group.
-In the third argument you need to put "**zbxtg;chat**" to indicate that you need to send this message to group chat.
-In case of success you 
+In the third argument you need to put "**zbxtg;chat**" to indicate that you need to send this message to group chat.<br/>
+In case of success you will receive test message in your group chat.
 
 ## Web interface, add media for users and create actions
 1. Add new media for user with group name (if you don't have such user, you can create a new one)<br/><img src="http://ableev.com/wp-content/uploads/zabbix-in-telegram-group-chat-new-media-for-user.png" width="500">
