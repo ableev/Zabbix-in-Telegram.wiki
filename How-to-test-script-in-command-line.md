@@ -7,7 +7,7 @@ If something won't be ok, additional info will appear in stdout.
 
 ## Testing simple text, private chats
 ```
-linux-20fr:~/Zabbix-in-Telegram # ./zbxtg.py "$username" test test
+linux-20fr:~/Zabbix-in-Telegram # ./zbxtg.py "@username" test test
 linux-20fr:~/Zabbix-in-Telegram #
 ```
 
