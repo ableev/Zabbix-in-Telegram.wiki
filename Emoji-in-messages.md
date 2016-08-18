@@ -1,4 +1,4 @@
-You can add some emojis in your messages from zabbbix.
+You can add some emojis in your messages from zabbix.
 
 You should have `emoji_map` variable in `zbxtg_settings.py` configuration.
 If you don't like default map, you can change it. 
