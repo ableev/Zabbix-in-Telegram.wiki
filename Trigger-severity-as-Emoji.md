@@ -7,7 +7,7 @@ This plugin supports [usage of chat emojis](Emoji-in-messages). You can use this
 You can find it in [zbxtg_settings.py](../blob/master/zbxtg_settings.example.py). 
 
 Format: `"Severity_name": "some_emoji_symbol"`  
-Make "Severity_name" match exactly the same name of trigger severity, so it would match Zabbix's `{TRIGGER.SEVERITY}`.
+Make "Severity_name" match `{TRIGGER.SEVERITY}` name from Zabbix.
 
 Example:
 
