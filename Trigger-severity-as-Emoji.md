@@ -27,7 +27,7 @@ You can use any emoji you want! Just make sure Telegram supports it and renders 
 
 ## Change Zabbix Action
 
-Add `{{{TRIGGER.SEVERITY}}}` as a prefix to the **message's subject**, so it would looks something like this:
+Add `{{{TRIGGER.SEVERITY}}}` as a prefix to the **message's subject**, so it would look something like this:
 
 `{{{TRIGGER.SEVERITY}}} FAIL: {TRIGGER.NAME} on {HOSTNAME}`
 
