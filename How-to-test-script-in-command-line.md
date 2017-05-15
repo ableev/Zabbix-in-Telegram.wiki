@@ -5,9 +5,11 @@ In case of success you will see no errors and you will get your message.
 
 If something won't be ok, additional info will appear in stdout.
 
+### Using `sudo` strongly required. Replace `zabbix` with `zabbixsrv` if you have that one on you server.
+
 ## Testing simple text, private chats
 ```
-linux-20fr:~/Zabbix-in-Telegram # ./zbxtg.py "@username" test test
+linux-20fr:~/Zabbix-in-Telegram # sudo -u zabbix ./zbxtg.py "@username" test test
 linux-20fr:~/Zabbix-in-Telegram #
 ```
 
@@ -18,9 +20,9 @@ linux-20fr:~/Zabbix-in-Telegram #
 * if you see "`User 'username' needs to send some text bot in private`" that means that you hasn't sent message to your bot
 
 ## Testing simple text, group chats
-Make sure that you are using `zbxtg_group.py` for that
+Make sure that you are using `zbxtg_group.py` for that if your zabbix version < 3.0
 ```
-linux-20fr:~/Zabbix-in-Telegram # ./zbxtg_group.py "Zabbix in Telegram" test test
+linux-20fr:~/Zabbix-in-Telegram # sudo -u zabbix ./zbxtg_group.py "Zabbix in Telegram" test test
 linux-20fr:~/Zabbix-in-Telegram #
 ```
 
@@ -32,7 +34,7 @@ linux-20fr:~/Zabbix-in-Telegram #
 ## Testing graphs
 Check you `zbxtg_settings.py` 
 ```
-linux-20fr:~/Zabbix-in-Telegram # grep -E 'zbx_(server|api)' ./zbxtg_settings.py
+linux-20fr:~/Zabbix-in-Telegram # sudo -u zabbix grep -E 'zbx_(server|api)' ./zbxtg_settings.py
 zbx_server = "http://10.100.100.45/zabbix/" # zabbix server full url
 zbx_api_user = "Admin"
 zbx_api_pass = "zabbix"
@@ -42,7 +44,7 @@ Make sure that your `zbx_server` has correct url of zabbix ui. Fill in `zbx_api_
 If your web ui available via https only and doesn't have valid certificate, change `zbx_api_verify` to `True` to ignore SSL errors.
 
 ```
-linux-20fr:~/Zabbix-in-Telegram # ./zbxtg.py ableev test "$(echo -e 'zbxtg;graphs: \nzbxtg;graphs_period=3600\nzbxtg;itemid:12345\nzbxtg;title:ololo')"
+linux-20fr:~/Zabbix-in-Telegram # sudo -u zabbix ./zbxtg.py ableev test "$(echo -e 'zbxtg;graphs: \nzbxtg;graphs_period=3600\nzbxtg;itemid:12345\nzbxtg;title:ololo')"
 linux-20fr:~/Zabbix-in-Telegram #
 ```
 **Note**: you can replace `12345` with real itemid (if you know something about it).
