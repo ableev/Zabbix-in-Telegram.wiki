@@ -24,4 +24,17 @@ zbx_db_password = "zbxtg"
 
 ```while true; do python ZbxTgDaemon.py; sleep 1; done```
 
-Note: if you close command line, script dies. Use script in `screen`/`tmux`,
+Note: if you close command line, script dies. Use script in `screen`/`tmux.
+
+
+## Available commands
+
+
+`/triggers` – shows active problems
+
+`/triggers host=www1 trigger=Nginx` – filters active triggers by host and trigger
+
+## Refreshing graphs
+
+In case you activated `graph_buttons` parameter (`zbxtg;graph_buttons` in action), you can get graphs with several buttons under it.
+Interactive bot will detect which button was pressed and send you new graph with current itemid. 
