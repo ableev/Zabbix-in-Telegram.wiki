@@ -1,0 +1,1 @@
+If you are using two or more zabbix servers with only one bot, you can mark messages from different servers by enabling signature in config file.
