@@ -41,7 +41,7 @@ zbx_api_pass = "zabbix"
 zbx_api_verify = False  # True - do not ignore self signed certificates, False - ignore
 ```
 Make sure that your `zbx_server` has correct url of zabbix ui. Fill in `zbx_api_user` and `zbx_api_pass` with valid account (if you don't have it, you can create new user with read-only rights).
-If your web ui available via https only and doesn't have valid certificate, change `zbx_api_verify` to `True` to ignore SSL errors.
+If your web ui available via https only and doesn't have valid certificate, change `zbx_api_verify` to `False` to ignore SSL errors.
 
 ```
 linux-20fr:~/Zabbix-in-Telegram # sudo -u zabbix ./zbxtg.py ableev test "$(echo -e 'zbxtg;graphs: \nzbxtg;graphs_period=3600\nzbxtg;itemid:12345\nzbxtg;title:ololo')"
