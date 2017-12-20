@@ -6,3 +6,7 @@ Reasons:
 * length of caption is limited up to 200 symbols. 200 symbols are not enough for default zabbix action. 
 
 For those who think that there are too much notifications: there are not. Because graphs are sending with `disable_notification` = `True`. This means that you won't be notified after the first message with text.
+
+# Workaround
+You can use ONE message instead of two, just add "zbxtg;single_message" to your action.
+And you'll see graph + text again.
