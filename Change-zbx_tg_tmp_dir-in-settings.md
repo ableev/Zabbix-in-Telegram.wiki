@@ -1,4 +1,5 @@
-Default value for `zbx_tg_tmp_dir` in `zbxtg_settings.py` is set to `/tmp/`.
+Default value for `zbx_tg_tmp_dir` in `zbxtg_settings.py` is set to `/tmp/` – IN OLD VERSIONS.
+NEW VERSION has `/var/tmp/` as a storage dir, no need to read the text below if you are using new one.
 
 Which means that after reboot (commonly) tmp dir will be erased and you will lost all your cached uids (for private and group chats).
 
