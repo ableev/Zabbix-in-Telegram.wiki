@@ -1,4 +1,4 @@
-zbxtg_settings.py
+File: zbxtg_settings.py
 
 http proxy for zabbix web ui and telegram api enable here
 
