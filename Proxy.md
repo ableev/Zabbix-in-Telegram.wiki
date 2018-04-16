@@ -1,13 +1,26 @@
-File: zbxtg_settings.py
+# If you want to use socks5 proxy
 
-http proxy for zabbix web ui and telegram api enable here
 
+Preparation:
+
+1. update pip: `sudo pip install --upgrade pip`
+2. update `requests`: `sudo pip install requests --upgrade` (right now working version is 2.18.4)
+3. install `pysocks`: `sudo pip install pysocks`
+
+Make sure that everything is ok:
 ```
-proxy_to_zbx = None
-proxy_to_tg = None
-
-#proxy_to_zbx = "proxy.local:3128"
-#proxy_to_tg = "proxy.local:3128"
+$ sudo pip freeze | grep -iE 'sock|req'
+PySocks==1.6.8
+requests==2.18.4
+requests-oauthlib==0.6.2
+requests-toolbelt==0.8.0
 ```
 
-To use socks proxy, read this: https://stackoverflow.com/questions/12601316/how-to-make-python-requests-work-via-socks-proxy
+Settings in `zbxtg_settings.py`:
+1. if you are using socks5 proxy with username and password
+`proxy_to_tg = "socks5://username:password@host:port"`
+
+2. if you are using socks5 proxy without username and password
+`proxy_to_tg = "socks5://host:port"`
+
+3. http/https proxy (such as squid) should be working as before
