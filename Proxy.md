@@ -3,6 +3,7 @@
 
 Preparation:
 
+0. Update the script (`zbxtg.py`) to the latest revision
 1. update pip: `sudo pip install --upgrade pip`
 2. update `requests`: `sudo pip install requests --upgrade` (right now working version is 2.18.4)
 3. install `pysocks`: `sudo pip install pysocks`
