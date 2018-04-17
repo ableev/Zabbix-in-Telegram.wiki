@@ -1,6 +1,10 @@
 # If you want to use socks5 proxy
 
 
+How to test proxy server: 
+`curl -sL --socks5 host:port --proxy-user username:password api.telegram.org | wc -l`
+
+
 Preparation:
 
 0. Update the script (`zbxtg.py`) to the latest revision
