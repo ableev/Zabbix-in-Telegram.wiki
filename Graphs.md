@@ -9,4 +9,11 @@ Everything about them
 4. Graph period: `zbxtg;graphs_period=10800`, choose default interval to see graph. You can change that in different actions
 
 
- 
+ ## Event age as graph period
+
+
+You can get graphs about recovered problems with the period of resolved problem.
+
+E.g. `zbxtg;graphs_period:3600` will send you a graph with 1 hour interval;
+
+`zbxtg;graphs_age:{EVENT.AGE}` will send you a graph with 2 hours 45 minutes in case your problem last for 2 hours 45 minutes - works for recovery only. In that case "graphs_period" will be ignored. 
