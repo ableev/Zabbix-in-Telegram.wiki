@@ -3,7 +3,9 @@
 
 How to test proxy server: 
 
-`curl -sL --socks5 host:port --proxy-user username:password https://api.telegram.org | wc -l`
+`curl -IL --socks5 host:port --proxy-user username:password https://api.telegram.org`
+
+*WARNING*: if you are using public "socks5 proxy server for Telegram" it might not work!!!
 
 
 Preparation:
