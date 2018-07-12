@@ -5,7 +5,10 @@ If you want to use private channels, you need to use tips and tricks from intern
 
 Shortly:
 1. Get chatid of private channel
-2. Save it manually to uids.txt with random username, for example, "123"
+2. Save it manually to uids.txt with random username, for example, "123" 
+
+`echo "name;private;-uidPrivateGroup" > uids.txt`
+
 3. Use "123" as telegram media for any user
 
 ### Script won't be getting any info about chat_id if it finds chat_id in cache file
