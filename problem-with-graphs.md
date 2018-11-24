@@ -1,0 +1,1 @@
+I already try all methed about send message with graphs from zabbix to telegram group ,,But I have always failed，I can be sure that I can send text messages，， but without grapgs  
