@@ -1,1 +1,0 @@
-No matter what message I send on the command line, it is sent successfully, but there is always only a text message received in the telegram, no graphs
